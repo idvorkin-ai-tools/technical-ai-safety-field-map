@@ -126,3 +126,12 @@ main code{overflow-wrap:anywhere}
   .bar-in{flex-wrap:wrap;gap:6px 10px;padding:9px 16px}
   .bar .brand{flex:1 0 100%;font-size:12px}
 }
+/* widgets/superposition-toy.js */
+.lab .lab-ax{fill:var(--ink-dim);font-size:9.5px}
+.lab .lab-ax-off{fill:var(--off-bright)}
+.lab .lab-ax-def{fill:var(--def)}
+.lab .hm-pos,.lab .bar-own{fill:var(--def)}
+.lab .hm-neg,.lab .bar-sup{fill:var(--off)}
+.lab .lab-track{fill:var(--panel-2)}
+.lab .lab-note{font-size:12.5px;color:var(--ink-dim);max-width:none}
+.lab .bar-weak{fill:var(--ink-dim)}
